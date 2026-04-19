@@ -1,0 +1,6 @@
+// Root build.gradle must be empty for modern Gradle.
+// DO NOT add buildscript or repositories here.
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}

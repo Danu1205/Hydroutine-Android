@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Hydroutine" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/blue_medium</item>
+        <item name="colorOnPrimary">@color/text_primary</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@color/blue_dark</item>
+        <item name="android:navigationBarColor" tools:targetApi="o_mr1">@color/blue_dark</item>
+        <item name="android:windowBackground">@drawable/bg_gradient</item>
+    </style>
+</resources>

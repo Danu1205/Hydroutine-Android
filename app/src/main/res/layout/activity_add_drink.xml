@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/input_ml"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Amount (ml)"
+        android:inputType="number"
+        android:textColor="@color/text_primary"/>
+
+    <Button
+        android:id="@+id/btn_add"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/blue_medium"
+        android:textColor="@color/text_primary"/>
+
+</LinearLayout>
+
+

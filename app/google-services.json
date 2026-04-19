@@ -1,0 +1,31 @@
+{
+  "project_info": {
+    "project_number": "746575465472",
+    "project_id": "hydroutine",
+    "storage_bucket": "hydroutine.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:746575465472:android:16f1da21c627c331d51ce5",
+        "android_client_info": {
+          "package_name": "com.danush.hydroutine"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwGCv9YjXE1rrMHdT5K1zSnRFGfVYWMNI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
+
+

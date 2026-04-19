@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blue_light">#64B5F6</color>
+    <color name="blue_medium">#1E88E5</color>
+    <color name="blue_dark">#0D47A1</color>
+    <color name="glass_white">#80FFFFFF</color>
+    <color name="glass_stroke">#40FFFFFF</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+</resources>

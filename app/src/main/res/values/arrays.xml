@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="gender_options">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+    </string-array>
+    
+    <string-array name="weight_options">
+        <item>50 kg</item>
+        <item>55 kg</item>
+        <item>60 kg</item>
+        <item>65 kg</item>
+        <item>70 kg</item>
+        <item>75 kg</item>
+        <item>80 kg</item>
+        <item>85 kg</item>
+        <item>90 kg</item>
+        <item>95 kg</item>
+        <item>100 kg</item>
+    </string-array>
+    
+    <string-array name="unit_options">
+        <item>ml</item>
+        <item>oz</item>
+        <item>cups</item>
+    </string-array>
+</resources>
